@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Nunito", sans-serif;
+  background-color: aliceblue;
+}
+header {
+  padding: 20px;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+nav {
+  width: 98%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(49, 34, 12);
+  height: 50px;
+  border-radius: 10px;
+  position: fixed;
+  z-index: 100000;
+  transition-duration: 0.5s;
+}
+nav:hover {
+  background-color: rgb(102, 63, 5);
+  transition: all 0.5s ease-in-out;
+}
+
+.logo {
+  color: #f4dec4;
+  font-size: 15px;
+  padding-left: 20px;
+}
+
+.text {
+  color: rgb(76, 53, 14);
+  font-size: 70px;
+  padding-left: 20px;
+  padding-top: 20px;
+  position: absolute;
+  top: 35%;
+  left: 10%;
+  font-family: "Playfair Display", serif;
+}
+.item {
+  width: 80%;
+  background-color: #f4dec4;
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  border-radius: 10px;
+}
+.item img {
+  width: 600px;
+  height: 600px;
+  border-radius: 10px;
+}
+.btn4 {
+  color: white;
+  height: 50px;
+  width: 500px;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 30px;
+  background-color: rgb(0, 0, 0);
+  border: 2px solid rgb(183, 162, 162);
+  transition-duration: 0.5s;
+}
+.btn4:hover {
+  height: 60px;
+  width: 550px;
+  border-radius: 15px;
+  background-color: rgb(65, 41, 8);
+  border: 2px solid rgb(224, 224, 88);
+  transition: all 0.5s ease-in-out;
+}
+.order {
+  display: flex;
+  color: black;
+}
