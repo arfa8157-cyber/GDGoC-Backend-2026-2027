@@ -39,7 +39,7 @@ nav ul {
   padding-right: 20px;
 }
 nav button {
-  width: 60px;
+  width: 70px;
   padding: 10px;
   height: 20%;
   border: none;
@@ -48,7 +48,7 @@ nav button {
   transition-duration: 0.5s;
 }
 nav button:hover {
-  width: 70px;
+  width: 85px;
   color: black;
   transition: all 0.5s ease-in-out;
 }
@@ -171,7 +171,7 @@ section {
 }
 .btn3:hover {
   height: 60px;
-  width: 800px;
+  width: 600px;
   border-radius: 15px;
   background-color: rgb(65, 41, 8);
   border: 2px solid rgb(224, 224, 88);
